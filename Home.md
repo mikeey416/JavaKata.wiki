@@ -6,7 +6,9 @@ What is Kata? Kata is a Japanese word meaning literally "form". In martial arts,
 In this Java Training, you have to learn programming step by step by practice along with proper knowledge. 
 
 But first you need to setup the requirements to this training.
-
+<br>
+<br>
+<br>
 
 ## Setup Requirements
 <br>
