@@ -29,10 +29,12 @@ But first you need to setup the requirements to this training.
    The main directory is C:\Program Files\Java or C:\Program Files (x86)\Java. We will call this JAVA HOME.<br>
    <br>
 **Step 3**. Include JDK 8 "bin" Directory in the Windows Environment PATH <br>
+    <br>
     For Windows 10, <br>
-         a. In windows start, search for `environment variables`, and click `Edit the system environment variables`.
-         b. Once System Properties window shows up, on the Advance Tab, click the `Environment Variables...` button.
-         c. 
+         a. In windows start, search for `environment variables`, and click `Edit the system environment variables`. System Properties window shows up.
+          
+         b. Once , on the Advance Tab, click the `Environment Variables...` button.
+         c. The Environment Variables will show up
 
 
 <br>
