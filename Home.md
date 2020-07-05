@@ -31,12 +31,24 @@ But first you need to setup the requirements to this training.
 **Step 3**. Include JDK 8 "bin" Directory in the Windows Environment PATH <br>
     <br>
     For Windows 10, <br>
-         a. In windows start, search for `environment variables`, and click `Edit the system environment variables`. System Properties window shows up.
-          
-         b. Once , on the Advance Tab, click the `Environment Variables...` button.
-         c. The Environment Variables will show up
-
-
+    a. In windows start, search for `environment variables`, and click `Edit the system environment variables`. System Properties window shows up.<br>
+           <img src="https://user-images.githubusercontent.com/63382360/86526623-e7357b80-bec8-11ea-92ef-9f2ec9c2a585.png" width="350" height="400"/>
+       <br>
+    b. Once , on the Advance Tab, click the `Environment Variables...` button. The Environment Variables will show up.<br>
+           <img src="https://user-images.githubusercontent.com/63382360/86526651-3380bb80-bec9-11ea-875a-fedc9b22ef04.png" width="350" height="400"/>
+       <br>
+    c. Below, under System Variables, click the `New` button. Then set the JAVA_HOME. And Click ok. <br>
+           <img src="https://user-images.githubusercontent.com/63382360/86526711-ebae6400-bec9-11ea-99ad-68074a70c32e.png" width="600" height="200"/>
+       <br>
+    d. You have to add the include the JAVA_HOME to the PATH variable now. Under System Variable, Look for `Path`. Select and Click `Edit` button.<br>
+           <img src="https://user-images.githubusercontent.com/63382360/86526765-8dce4c00-beca-11ea-9b9f-500e45a356a1.png" width="600" height="200"/>
+       <br>
+    e. Once the Edit  environment variable window shows up, Click `New` button and enter `%JAVA_HOME%\bin`. Then click `OK` button. <br>   
+           <img src="https://user-images.githubusercontent.com/63382360/86526784-cd953380-beca-11ea-891a-f3eba9e17285.png" width="300" height="350"/>
+       <br>
+    f. To check if you have set the java path properly, open the command prompt(CMD) and type the command `java -version`. It should show up `java version "1.8.0_251"` <br>
+           <img src="https://user-images.githubusercontent.com/63382360/86526824-50b68980-becb-11ea-90c7-2216c96d4fc4.png" width="500" height="100"/>
+        <br>
 <br>
 ### Install Intellij Community Edition <br>
 
