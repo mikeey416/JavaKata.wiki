@@ -19,6 +19,6 @@ Once you have installed git, you may download JavaKata project. <br>
 <br>
 <br>
 
-**Step 3**. On the URL textbox, enter `https://github.com/mikeey416/JavaKata.git`.<br>
+**Step 3**. On the URL textbox, enter `https://github.com/mikeey416/JavaKata.git`<br>
 **Step 3**. Click `Clone` button.
 
