@@ -9,6 +9,13 @@ But first you need to setup the requirements to this training.
 
 
 ## Setup Requirements
+<br>
+<br>
+1. [Install Java specifically JDK 8](https://github.com/mikeey416/JavaKata/wiki/Home/_edit#install-java-specifically-jdk-8-)<br>
+2. [Install Intellij Community Edition](https://github.com/mikeey416/JavaKata/wiki#install-intellij-community-edition-)<br>
+3. [Install Git for Windows](https://github.com/mikeey416/JavaKata/wiki#install-git-for-windows-)<br>
+<br>
+<br>
 
 ### Install Java specifically JDK 8 <br>
 <br>
