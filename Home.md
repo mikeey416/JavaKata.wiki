@@ -13,7 +13,7 @@ But first you need to setup the requirements to this training.
 ### Install Java specifically JDK 8 <br>
 <br>
  
-**Step 1**. You can download it from here `https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html`. <br>
+**Step 1**. You can download it from here [https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html). <br>
        For windows 10, choose `jdk-8u251-windows-x64.exe`. <br>
        For lower windows version that support only 32-bit, choose `jdk-8u251-windows-i586.exe`. <br>
        
@@ -50,15 +50,27 @@ But first you need to setup the requirements to this training.
            <img src="https://user-images.githubusercontent.com/63382360/86526824-50b68980-becb-11ea-90c7-2216c96d4fc4.png" width="300" height="100"/>
         <br>
 <br>
-
+<br>
+<br>
 ### Install Intellij Community Edition <br>
 
-**Step 1**. Download and install Intellij Community Edition from `https://www.jetbrains.com/idea/download`. Choose Community Edition. <br>
+**Step 1**. Download and install Intellij Community Edition from [https://www.jetbrains.com/idea/download](https://www.jetbrains.com/idea/download). Choose Community Edition. <br>
 **Step 2**. Open Intellij and Click Configure > Structure For New Project. <br>
            <img src="https://user-images.githubusercontent.com/63382360/86526982-f5859680-becc-11ea-902f-8bc5d73d9244.png" width="500" height="400"/>
            <br>
 **Step 3**. Click the project SDK dropdown. If Java 8 is not yet added, Click Add SDK and Choose java 8 directory. Click `Apply` button and `Ok` button. <br>
            <img src="https://user-images.githubusercontent.com/63382360/86527006-341b5100-becd-11ea-9105-a79f7c4c9da8.png" width="300" height="100"/>
 <br>
-    
+<br>
+<br>    
 ### Install Git for Windows <br>
+<br>
+
+**Step 1**. Download Git for Windows here [https://git-scm.com/download/win](https://git-scm.com/download/win)<br>
+              For Windows 10, Choose [64-bit Git for Windows Setup](https://github.com/git-for-windows/git/releases/download/v2.27.0.windows.1/Git-2.27.0-64-bit.exe), <br>
+              For older Windows version, Choose [32-bit Git for Windows Setup](https://github.com/git-for-windows/git/releases/download/v2.27.0.windows.1/Git-2.27.0-32-bit.exe).<br>
+<br>
+**Step 2**. Once downloaded, install Git(use the default options by just keep on clicking next button)<br>
+**Step 3**. To verify you have successfully installed git, in the command prompt(CMD), enter `git --version`, you will get the output of git version.<br>
+<img src="https://user-images.githubusercontent.com/63382360/86529396-fc1f0880-bee2-11ea-9fa7-1b02632ab11b.png" width="150" height="50"/>
+<br>
