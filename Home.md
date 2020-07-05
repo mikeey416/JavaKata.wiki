@@ -47,10 +47,18 @@ But first you need to setup the requirements to this training.
            <img src="https://user-images.githubusercontent.com/63382360/86526784-cd953380-beca-11ea-891a-f3eba9e17285.png" width="300" height="350"/>
        <br>
     f. To check if you have set the java path properly, open the command prompt(CMD) and type the command `java -version`. It should show up `java version "1.8.0_251"` <br>
-           <img src="https://user-images.githubusercontent.com/63382360/86526824-50b68980-becb-11ea-90c7-2216c96d4fc4.png" width="500" height="100"/>
+           <img src="https://user-images.githubusercontent.com/63382360/86526824-50b68980-becb-11ea-90c7-2216c96d4fc4.png" width="300" height="100"/>
         <br>
 <br>
+
 ### Install Intellij Community Edition <br>
 
+**Step 1**. Download and install Intellij Community Edition from `https://www.jetbrains.com/idea/download`. Choose Community Edition. <br>
+**Step 2**. Open Intellij and Click Configure > Structure For New Project. <br>
+           <img src="https://user-images.githubusercontent.com/63382360/86526982-f5859680-becc-11ea-902f-8bc5d73d9244.png" width="500" height="400"/>
+           <br>
+**Step 3**. Click the project SDK dropdown. If Java 8 is not yet added, Click Add SDK and Choose java 8 directory. Click `Apply` button and `Ok` button. <br>
+           <img src="https://user-images.githubusercontent.com/63382360/86527006-341b5100-becd-11ea-9105-a79f7c4c9da8.png" width="300" height="100"/>
 <br>
-### Install GIT for Windows <br>
+    
+### Install Git for Windows <br>
