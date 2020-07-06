@@ -36,7 +36,7 @@ But first you need to setup the requirements to this training.
                 **JDK** -  `C:\Program Files (x86)\Java\jdk1.8.0_251` <br>
                 **JRE** - `C:\Program Files (x86)\Java\jre1.8.0_251` <br>
 
-   The main directory is C:\Program Files\Java or C:\Program Files (x86)\Java. We will call this JAVA HOME.<br>
+   The main directory is C:\Program Files\Java\jdk1.8.0_251 or C:\Program Files (x86)\Java\jdk1.8.0_251. We will call this JAVA HOME.<br>
    <br>
 **Step 3**. Include JDK 8 "bin" Directory in the Windows Environment PATH <br>
     <br>
