@@ -9,7 +9,7 @@ Once you have installed git, you may download JavaKata project. <br>
             Otherwise, if have started IntelliJ and it opened an existing project, you may click on the menu at the top:<br> 
 
 * (Intellij version 2020) - `VCS` > `Get from version control`.<br>
-<img src="https://user-images.githubusercontent.com/63382360/86529830-7b620b80-bee6-11ea-8c8a-edbf8feef6d3.png" width="300" height="300"/>
+<img src="https://user-images.githubusercontent.com/63382360/86529938-135ff500-bee7-11ea-8a46-ea016fd4ed2d.png" width="300" height="300"/>
 <br>
 <br>
 
